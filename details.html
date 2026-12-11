@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>E-Shopper - Product Details</title>
+
+    <link rel="stylesheet" href="style.css">
+
+
+    <style>
+
+        .details-section{
+            padding-top:8rem;
+        }
+
+        .details-title{
+            text-align:center;
+            margin-bottom:3rem;
+        }
+
+        .product-details{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:40px;
+            align-items:center;
+            background-color:var(--container-color);
+            padding:35px;
+            margin-bottom:30px;
+            border-radius:1rem;
+        }
+
+        .product-image{
+            text-align:center;
+        }
+
+        .product-image img{
+            width:300px;
+            max-width:100%;
+        }
+
+        .product-info h2{
+            margin-bottom:8px;
+        }
+
+        .product-number{
+            display:inline-block;
+            background-color:var(--first-color);
+            color:white;
+            padding:5px 10px;
+            border-radius:.3rem;
+            margin-bottom:12px;
+        }
+
+        .product-type{
+            display:block;
+            margin-bottom:10px;
+        }
+
+        .product-price{
+            color:var(--first-color);
+            font-size:1.4rem;
+            font-weight:bold;
+            margin-bottom:15px;
+        }
+
+        .product-description{
+            line-height:1.7;
+            margin-bottom:20px;
+        }
+
+        .product-info h3{
+            margin-bottom:10px;
+        }
+
+        .size{
+            margin-bottom:20px;
+        }
+
+        .size button{
+            padding:9px 14px;
+            margin-right:5px;
+            border:1px solid #ccc;
+            background-color:var(--body-color);
+            cursor:pointer;
+        }
+
+        .size button:hover{
+            background-color:var(--first-color);
+            color:white;
+        }
+
+        .size button.selected{
+            background-color:var(--first-color);
+            color:white;
+        }
+
+        .quantity{
+            margin-bottom:20px;
+        }
+
+        .quantity input{
+            width:60px;
+            padding:9px;
+            border:1px solid #ccc;
+        }
+
+        .cart-button{
+            display:inline-block;
+            background-color:var(--first-color);
+            color:white;
+            padding:11px 22px;
+            border:none;
+            border-radius:.5rem;
+            cursor:pointer;
+            font-size:1rem;
+        }
+
+        .cart-button:hover{
+            background-color:var(--first-color-alt);
+        }
+
+
+        @media screen and (max-width:776px){
+
+            .product-details{
+                grid-template-columns:1fr;
+                padding:25px;
+            }
+
+            .details-section{
+                padding-top:6rem;
+            }
+
+            .product-image img{
+                width:230px;
+            }
+
+        }
+
+    </style>
+
+<link rel="stylesheet" href="frontend.css">
+<link rel="stylesheet" href="extras.css">
+</head>
+
+
+<body>
+
+
+    <!-- Header -->
+
+    <header class="header">
+
+        <nav class="nav container">
+
+            <a href="index.html" class="nav-logo">
+
+                <i class='bx bxs-shopping-bags nav-logo-icon'></i>
+
+                e-shopper
+
+            </a>
+
+
+            <ul class="nav-list">
+
+                <li>
+                    <a href="index.html" class="nav-link">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="shop.html" class="nav-link">
+                        Shop
+                    </a>
+                </li>
+
+                <li>
+                    <a href="cart.html" class="nav-link">
+                        Cart
+                    </a>
+                </li>
+
+                <li>
+                    <a href="blog.html" class="nav-link">
+                        Blog
+                    </a>
+                </li>
+
+                <li>
+                    <a href="faq.html" class="nav-link">
+                        FAQ
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html" class="nav-link">
+                        Contact
+                    </a>
+                </li>
+
+            <li class="nav-item"><a href="wishlist.html" class="nav-link">Wishlist</a></li><li class="nav-item"><a href="orders.html" class="nav-link">Orders</a></li><li class="nav-item"><a href="profile.html" class="nav-link">Profile</a></li>
+<li class="nav-item"><a href="compare.html" class="nav-link">Compare</a></li>
+<li class="nav-item"><a href="offers.html" class="nav-link">Offers</a></li>
+<li class="nav-item"><a href="reviews.html" class="nav-link">Reviews</a></li>
+<li class="nav-item"><a href="support.html" class="nav-link">Help</a></li>
+<li class="nav-item"><a href="account.html" class="nav-link">Account</a></li>
+<li class="nav-item"><a href="admin.html" class="nav-link">Admin</a></li>
+</ul>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- Product Details -->
+
+    <section class="section container details-section">
+
+        <h1 class="section-title details-title">
+            Product Details
+        </h1>
+
+
+
+        <!-- 01 Cardigan -->
+
+        <div class="product-details" id="cardigan">
+
+            <div class="product-image">
+
+                <img
+                    src="https://i.postimg.cc/FHrrbY93/slide-2.png"
+                    alt="Cardigan">
+
+            </div>
+
+
+            <div class="product-info">
+
+                <span class="product-number">
+                    01
+                </span>
+
+                <h2>
+                    The "Cardigan"
+                </h2>
+
+                <span class="product-type">
+                    Woolen
+                </span>
+
+                <p class="product-price">
+                    $19.99
+                </p>
+
+                <p class="product-description">
+                    A comfortable woolen cardigan with a simple
+                    and stylish design. Perfect for keeping warm
+                    while maintaining a casual appearance.
+                </p>
+
+                <h3>Select Size</h3>
+
+                <div class="size">
+
+                    <button onclick="selectSize(this)">S</button>
+                    <button onclick="selectSize(this)">M</button>
+                    <button onclick="selectSize(this)">L</button>
+                    <button onclick="selectSize(this)">XL</button>
+
+                </div>
+
+
+                <div class="quantity">
+
+                    <h3>Quantity</h3>
+
+                    <input
+                        type="number"
+                        value="1"
+                        min="1">
+
+                </div>
+
+
+                <button
+                    class="cart-button"
+                    onclick="addToCart(
+                        'The Cardigan',
+                        19.99,
+                        'https://i.postimg.cc/FHrrbY93/slide-2.png',
+                        this
+                    )">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 02 Jqueezy -->
+
+        <div class="product-details" id="jqueezy">
+
+            <div class="product-image">
+
+                <img
+                    src="https://i.postimg.cc/MTF55f2T/slide-3.png"
+                    alt="Jqueezy Ski Suit">
+
+            </div>
+
+
+            <div class="product-info">
+
+                <span class="product-number">02</span>
+
+                <h2>Jqueezy</h2>
+
+                <span class="product-type">
+                    Ski Suit
+                </span>
+
+                <p class="product-price">
+                    $39.99
+                </p>
+
+                <p class="product-description">
+                    A warm and comfortable ski suit designed for
+                    winter activities. Its stylish appearance makes
+                    it suitable for cold weather adventures.
+                </p>
+
+                <h3>Select Size</h3>
+
+                <div class="size">
+
+                    <button onclick="selectSize(this)">S</button>
+                    <button onclick="selectSize(this)">M</button>
+                    <button onclick="selectSize(this)">L</button>
+                    <button onclick="selectSize(this)">XL</button>
+
+                </div>
+
+
+                <div class="quantity">
+
+                    <h3>Quantity</h3>
+
+                    <input
+                        type="number"
+                        value="1"
+                        min="1">
+
+                </div>
+
+
+                <button
+                    class="cart-button"
+                    onclick="addToCart(
+                        'Jqueezy',
+                        39.99,
+                        'https://i.postimg.cc/MTF55f2T/slide-3.png',
+                        this
+                    )">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 03 Jurry -->
+
+        <div class="product-details" id="jurry">
+
+            <div class="product-image">
+
+                <img
+                    src="https://i.postimg.cc/jjk3gFyt/slide-1.png"
+                    alt="Jurry Zipper">
+
+            </div>
+
+
+            <div class="product-info">
+
+                <span class="product-number">03</span>
+
+                <h2>Jurry</h2>
+
+                <span class="product-type">
+                    Zipper
+                </span>
+
+                <p class="product-price">
+                    $16.99
+                </p>
+
+                <p class="product-description">
+                    A simple and modern zipper jacket designed for
+                    everyday casual wear and comfortable outdoor use.
+                </p>
+
+                <h3>Select Size</h3>
+
+                <div class="size">
+
+                    <button onclick="selectSize(this)">S</button>
+                    <button onclick="selectSize(this)">M</button>
+                    <button onclick="selectSize(this)">L</button>
+                    <button onclick="selectSize(this)">XL</button>
+
+                </div>
+
+
+                <div class="quantity">
+
+                    <h3>Quantity</h3>
+
+                    <input
+                        type="number"
+                        value="1"
+                        min="1">
+
+                </div>
+
+
+                <button
+                    class="cart-button"
+                    onclick="addToCart(
+                        'Jurry',
+                        16.99,
+                        'https://i.postimg.cc/jjk3gFyt/slide-1.png',
+                        this
+                    )">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 04 Windbreaker -->
+
+        <div class="product-details" id="windbreaker">
+
+            <div class="product-image">
+
+                <img
+                    src="https://i.postimg.cc/2SNPfMqw/new-1.png"
+                    alt="Windbreaker Jacket">
+
+            </div>
+
+
+            <div class="product-info">
+
+                <span class="product-number">04</span>
+
+                <h2>Windbreaker Jacket</h2>
+
+                <span class="product-type">
+                    Jacket
+                </span>
+
+                <p class="product-price">
+                    $14.99
+                </p>
+
+                <p class="product-description">
+                    A lightweight windbreaker jacket designed for
+                    casual everyday wear and outdoor activities.
+                </p>
+
+                <h3>Select Size</h3>
+
+                <div class="size">
+
+                    <button onclick="selectSize(this)">S</button>
+                    <button onclick="selectSize(this)">M</button>
+                    <button onclick="selectSize(this)">L</button>
+                    <button onclick="selectSize(this)">XL</button>
+
+                </div>
+
+
+                <div class="quantity">
+
+                    <h3>Quantity</h3>
+
+                    <input
+                        type="number"
+                        value="1"
+                        min="1">
+
+                </div>
+
+
+                <button
+                    class="cart-button"
+                    onclick="addToCart(
+                        'Windbreaker Jacket',
+                        14.99,
+                        'https://i.postimg.cc/2SNPfMqw/new-1.png',
+                        this
+                    )">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 05 Air Jordan -->
+
+        <div class="product-details" id="airjordan">
+
+            <div class="product-image">
+
+                <img
+                    src="https://i.postimg.cc/QtRrKttL/new-2.png"
+                    alt="Air Jordan Zipper">
+
+            </div>
+
+
+            <div class="product-info">
+
+                <span class="product-number">05</span>
+
+                <h2>Air Jordan Zipper</h2>
+
+                <span class="product-type">
+                    Jacket
+                </span>
+
+                <p class="product-price">
+                    $11.99
+                </p>
+
+                <p class="product-description">
+                    A sporty zipper jacket with a modern design
+                    suitable for casual outfits and everyday use.
+                </p>
+
+                <h3>Select Size</h3>
+
+                <div class="size">
+
+                    <button onclick="selectSize(this)">S</button>
+                    <button onclick="selectSize(this)">M</button>
+                    <button onclick="selectSize(this)">L</button>
+                    <button onclick="selectSize(this)">XL</button>
+
+                </div>
+
+
+                <div class="quantity">
+
+                    <h3>Quantity</h3>
+
+                    <input
+                        type="number"
+                        value="1"
+                        min="1">
+
+                </div>
+
+
+                <button
+                    class="cart-button"
+                    onclick="addToCart(
+                        'Air Jordan Zipper',
+                        11.99,
+                        'https://i.postimg.cc/QtRrKttL/new-2.png',
+                        this
+                    )">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 06 Fur Jacket -->
+
+        <div class="product-details" id="furjacket">
+
+            <div class="product-image">
+
+                <img
+                    src="https://i.postimg.cc/bNkVZPJK/new-3.png"
+                    alt="Fur Jacket">
+
+            </div>
+
+
+            <div class="product-info">
+
+                <span class="product-number">06</span>
+
+                <h2>Fur Jacket</h2>
+
+                <span class="product-type">
+                    Jacket
+                </span>
+
+                <p class="product-price">
+                    $4.99
+                </p>
+
+                <p class="product-description">
+                    A warm and stylish fur jacket designed to provide
+                    comfort during colder weather.
+                </p>
+
+                <h3>Select Size</h3>
+
+                <div class="size">
+
+                    <button onclick="selectSize(this)">S</button>
+                    <button onclick="selectSize(this)">M</button>
+                    <button onclick="selectSize(this)">L</button>
+                    <button onclick="selectSize(this)">XL</button>
+
+                </div>
+
+
+                <div class="quantity">
+
+                    <h3>Quantity</h3>
+
+                    <input
+                        type="number"
+                        value="1"
+                        min="1">
+
+                </div>
+
+
+                <button
+                    class="cart-button"
+                    onclick="addToCart(
+                        'Fur Jacket',
+                        4.99,
+                        'https://i.postimg.cc/bNkVZPJK/new-3.png',
+                        this
+                    )">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 07 Fleece Jacket -->
+
+        <div class="product-details" id="fleecejacket">
+
+            <div class="product-image">
+
+                <img
+                    src="https://i.postimg.cc/90TbwPWG/new-4.png"
+                    alt="Fleece Jacket">
+
+            </div>
+
+
+            <div class="product-info">
+
+                <span class="product-number">07</span>
+
+                <h2>Fleece Jacket</h2>
+
+                <span class="product-type">
+                    Jacket
+                </span>
+
+                <p class="product-price">
+                    $24.99
+                </p>
+
+                <p class="product-description">
+                    A soft fleece jacket made for warmth and comfort.
+                    Perfect for cool weather and everyday activities.
+                </p>
+
+                <h3>Select Size</h3>
+
+                <div class="size">
+
+                    <button onclick="selectSize(this)">S</button>
+                    <button onclick="selectSize(this)">M</button>
+                    <button onclick="selectSize(this)">L</button>
+                    <button onclick="selectSize(this)">XL</button>
+
+                </div>
+
+
+                <div class="quantity">
+
+                    <h3>Quantity</h3>
+
+                    <input
+                        type="number"
+                        value="1"
+                        min="1">
+
+                </div>
+
+
+                <button
+                    class="cart-button"
+                    onclick="addToCart(
+                        'Fleece Jacket',
+                        24.99,
+                        'https://i.postimg.cc/90TbwPWG/new-4.png',
+                        this
+                    )">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 08 Floral Blouse -->
+
+        <div class="product-details" id="floralblouse">
+
+            <div class="product-image">
+
+                <img
+                    src="https://i.postimg.cc/GhFzcjgR/new-5.png"
+                    alt="Floral Blouse">
+
+            </div>
+
+
+            <div class="product-info">
+
+                <span class="product-number">08</span>
+
+                <h2>Floral Blouse</h2>
+
+                <span class="product-type">
+                    Blouse
+                </span>
+
+                <p class="product-price">
+                    $7.99
+                </p>
+
+                <p class="product-description">
+                    A stylish floral blouse with a simple design
+                    suitable for casual occasions and everyday wear.
+                </p>
+
+                <h3>Select Size</h3>
+
+                <div class="size">
+
+                    <button onclick="selectSize(this)">S</button>
+                    <button onclick="selectSize(this)">M</button>
+                    <button onclick="selectSize(this)">L</button>
+                    <button onclick="selectSize(this)">XL</button>
+
+                </div>
+
+
+                <div class="quantity">
+
+                    <h3>Quantity</h3>
+
+                    <input
+                        type="number"
+                        value="1"
+                        min="1">
+
+                </div>
+
+
+                <button
+                    class="cart-button"
+                    onclick="addToCart(
+                        'Floral Blouse',
+                        7.99,
+                        'https://i.postimg.cc/GhFzcjgR/new-5.png',
+                        this
+                    )">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- 09 Nike Jacket -->
+
+        <div class="product-details" id="nikejacket">
+
+            <div class="product-image">
+
+                <img
+                    src="https://i.postimg.cc/MH8R4CSQ/new-6.png"
+                    alt="Nike Jacket">
+
+            </div>
+
+
+            <div class="product-info">
+
+                <span class="product-number">09</span>
+
+                <h2>Nike Jacket</h2>
+
+                <span class="product-type">
+                    Jacket
+                </span>
+
+                <p class="product-price">
+                    $5.99
+                </p>
+
+                <p class="product-description">
+                    A sporty casual jacket designed for comfortable
+                    everyday use with a simple athletic appearance.
+                </p>
+
+                <h3>Select Size</h3>
+
+                <div class="size">
+
+                    <button onclick="selectSize(this)">S</button>
+                    <button onclick="selectSize(this)">M</button>
+                    <button onclick="selectSize(this)">L</button>
+                    <button onclick="selectSize(this)">XL</button>
+
+                </div>
+
+
+                <div class="quantity">
+
+                    <h3>Quantity</h3>
+
+                    <input
+                        type="number"
+                        value="1"
+                        min="1">
+
+                </div>
+
+
+                <button
+                    class="cart-button"
+                    onclick="addToCart(
+                        'Nike Jacket',
+                        5.99,
+                        'https://i.postimg.cc/MH8R4CSQ/new-6.png',
+                        this
+                    )">
+
+                    Add to Cart
+
+                </button>
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- Footer -->
+
+    <footer class="footer section">
+
+        <div class="footer-container container grid">
+
+
+            <div class="footer-content">
+
+                <a href="index.html" class="footer-logo">
+                    e-shopper
+                </a>
+
+                <p class="footer-description">
+                    Enjoy the biggest sale
+                    <br>
+                    of your life
+                </p>
+
+            </div>
+
+
+
+            <div class="footer-content">
+
+                <h3 class="footer-title">
+                    About
+                </h3>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="#" class="footer-link">
+                            About us
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">
+                            Customer Support
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">
+                            Support Center
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+            <div class="footer-content">
+
+                <h3 class="footer-title">
+                    Our Services
+                </h3>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="shop.html" class="footer-link">
+                            Shop
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">
+                            Discounts
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">
+                            Shipping Mode
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+            <div class="footer-content">
+
+                <h3 class="footer-title">
+                    Our Company
+                </h3>
+
+                <ul class="footer-links">
+
+                    <li>
+                        <a href="registration.html" class="footer-link">
+                            Register
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html" class="footer-link">
+                            Contact Us
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="#" class="footer-link">
+                            About Us
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+        </div>
+
+
+        <span class="footer-copy">
+
+            &#169;
+
+            <a href="#">
+                ULTRA CODE
+            </a>
+
+            . All rights reserved
+
+        </span>
+
+    </footer>
+
+
+
+    <!-- JavaScript -->
+
+    <script>
+
+        function selectSize(button){
+
+            let sizeContainer =
+                button.parentElement;
+
+
+            let buttons =
+                sizeContainer.querySelectorAll("button");
+
+
+            buttons.forEach(function(item){
+
+                item.classList.remove("selected");
+
+            });
+
+
+            button.classList.add("selected");
+
+        }
+
+
+
+        function addToCart(name, price, image, button){
+
+            let productInfo =
+                button.parentElement;
+
+
+            let selectedSize =
+                productInfo.querySelector(".size .selected");
+
+
+            let quantityInput =
+                productInfo.querySelector(
+                    ".quantity input"
+                );
+
+
+            if(selectedSize === null){
+
+                alert(
+                    "Please select a size"
+                );
+
+                return;
+
+            }
+
+
+            let size =
+                selectedSize.innerHTML;
+
+
+            let quantity =
+                Number(quantityInput.value);
+
+
+            if(quantity < 1){
+
+                quantity = 1;
+
+            }
+
+
+            let cart =
+                JSON.parse(
+                    localStorage.getItem("cart")
+                ) || [];
+
+
+            let existingProduct =
+                cart.find(function(item){
+
+                    return item.name === name
+                    && item.size === size;
+
+                });
+
+
+            if(existingProduct){
+
+                existingProduct.quantity +=
+                    quantity;
+
+            }
+
+            else{
+
+                let product = {
+
+                    name:name,
+
+                    price:price,
+
+                    image:image,
+
+                    size:size,
+
+                    quantity:quantity
+
+                };
+
+
+                cart.push(product);
+
+            }
+
+
+            localStorage.setItem(
+
+                "cart",
+
+                JSON.stringify(cart)
+
+            );
+
+
+            window.location.href =
+                "cart.html";
+
+        }
+
+    </script>
+
+
+<script src="frontend.js"></script>
+<script src="extras.js"></script>
+</body>
+
+</html>
